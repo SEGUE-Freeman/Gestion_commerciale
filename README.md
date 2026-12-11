@@ -1,2 +1,2 @@
 # Gestion_commerciale
-Premier projet SQL
+GESTION COMMERCIALE : Fiabiliser la vision des opérations
